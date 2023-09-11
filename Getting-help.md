@@ -1,5 +1,3 @@
-# Getting help
-
 For any information or help running DIMet, you can get in touch with: 
 
 * [Johanna Galvis](mailto:deisy-johanna.galvis-rodriguez[AT]u-bordeaux.fr)
