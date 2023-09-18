@@ -12,6 +12,6 @@ _Note_: DIMet is intended for downstream analysis of tracer metabolomics data th
 _Formatting and normalisation helper_: scripts for formatting and normalization are provided in [Tracegroomer](https://github.com/johaGL/Tracegroomer).
 
 
-The user can navigate across all the sections that are displayed at the right side of this Wiki.
+The sections are displayed in the right panel.
 
 -----------------------------------------------------------------------------------------------
