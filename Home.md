@@ -1,7 +1,7 @@
 DIMet: Differential analysis of Isotope-labeled targeted Metabolomics data
 ===
 
-![](img/logo_opt_4.png) 
+<img src="img/logo_opt_4_big.png" alt="drawing" width="160"/>
 
 # Presentation
 
