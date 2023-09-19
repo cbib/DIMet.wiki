@@ -14,14 +14,12 @@ DIMet supports the differential analysis of targeted tracer metabolomics data, w
 
 To do so, DIMet accepts three types of measures: a) isotopologues’ quantifications, b) fractional contributions (also known as mean enrichment), c) full metabolites’ abundances.
 
-Moreover, DIMet offers a **pathway-based omics integration** between Transcriptomics and Isotope-labeled targeted Metabolomics, using the differential metrics, via the **Metabologram**.
+Moreover, DIMet offers a **pathway-based omics integration** between Transcriptomics and Isotope-labeled targeted Metabolomics, using  **Metabolograms**.
 
-Further visualization options are also adapted to the different types of measures.
-
-The present **Wiki** provides the instructions and examples that the user needs to run DIMet.  
+This **Wiki** provides instructions and examples for configuring and running DIMet.  
 It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
-This Wiki is divided into the following sections (click for navigating into each one of them):
+This documentation is divided into the following sections (click on the sub-titles to expand the section of interest):
 
 [[1. Using DIMet | 1. Using DIMet]]
 
