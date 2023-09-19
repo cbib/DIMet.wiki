@@ -18,7 +18,7 @@ Moreover, DIMet offers a **pathway-based omics integration** between Transcripto
 
 Further visualization options are also adapted to the different types of measures.
 
-The present **Wiki** provides the instructions and examples that the user needs to run DIMet 
+The present **Wiki** provides the instructions and examples that the user needs to run DIMet.  
 It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
 This Wiki is divided into the following sections (click for navigating into each one of them):
