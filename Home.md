@@ -19,7 +19,7 @@ Moreover, DIMet offers a **pathway-based omics integration** between Transcripto
 This **Wiki** provides instructions and examples for configuring and running DIMet.  
 It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
-This documentation is divided into the following sections (click on the sub-titles to expand the section of interest):
+This documentation is divided into the following sections (click on each section name to expand the content):
 
 [[1. Using DIMet | 1. Using DIMet]]
 
