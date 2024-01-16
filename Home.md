@@ -24,6 +24,8 @@ This documentation is divided into the following sections (click on each section
 
 [[1. Using DIMet in the command line | 1. Using DIMet in the command line]]
 
+[[1.1. Documentation organization | 1.1. Documentation organization]]
+
 [[1.2. Organising your data for the analysis | 1.2. Organising your data for the analysis]]
 
 [[1.2.1. Data files | 1.2.1. Data files]] 
