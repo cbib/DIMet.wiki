@@ -34,6 +34,10 @@ This documentation is divided into the following sections (click on each section
 
 [[2. Using DIMet Galaxy | 2. Using DIMet Galaxy]]
 
+[[3. Statistical tests | 3. Statistical tests]]
+
+[[4. Output | 4. Output]]
+
 [[Getting help | Getting help]]
 
 
