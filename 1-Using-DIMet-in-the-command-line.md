@@ -1,8 +1,8 @@
-# 1.1. Using DIMet
+# 1.1 Using DIMet
 
 DIMet runs in the command line environment. 
 
-## 1.1.1. Using DIMet with provided datasets
+## 1.1.1 Using DIMet with provided datasets
 
 To **test the use of DIMet**, we provide datasets, configuration and bash scripts corresponding to the results presented in the manuscript "DIMet: An open-source tool for Differential analysis of Isotope-labeled targeted Metabolomics data" by J. Galvis *et al*. 
 are available at [Zenodo (manuscript_data)](https://zenodo.org/records/10005411):
@@ -81,7 +81,7 @@ are available at [Zenodo (manuscript_data)](https://zenodo.org/records/10005411)
 
 For more examples please download [Zenodo (minimal_examples_DIMet_command_line)](https://zenodo.org/records/8380706)
 
-## 1.1.2. Available analyses
+## 1.1.2 Available analyses
 
 - _pca_analysis_ computes the PCA and outputs tables with principal components and explained variances
 - _pca_plot_ generates classical PCA plots
@@ -99,6 +99,6 @@ All these analyses can be executed using a **generic command**, their specifics 
 ```commandline
 python -m dimet -cd config -cn GENERAL_CONFIGURATION_FILENAME
 ```
-This command line will be further explained, see paragraph below.
+The command must be run from the parent directory of the `config` folder (see the clickable bullet 'Whole structure of the downloaded folder' [above](https://github.com/cbib/DIMet/wiki/1.-Using-DIMet-in-the-command-line/#111-using-dimet-with-provided-datasets)). The `-cd` parameter must be set invariably as `config` (the directory containing the config files). The `-cn` parameter indicates the general configuration file name.
 
-The following sections of this Wiki page will guide you to compose your own analysis with the data and the configuration files required for running DIMet in the command line. We encourage the user to download the examples that we provide (Zenodo links in subsection 1.1.1.), as they illustrate all the types of analyses. Go to [[1.2. Organising your data for the analysis | 1.2. Organising your data for the analysis]] to start.
+The following sections of this Wiki page will guide you to compose your own analysis with the data and the configuration files required for running DIMet in the command line. We encourage the user to download the examples that we provide (Zenodo links in subsection 1.1.1), as they illustrate all the types of analyses. Go to [[1.2 Organising your data for the analysis | 1.2 Organising your data for the analysis]] to start.
