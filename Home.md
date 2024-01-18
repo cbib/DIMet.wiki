@@ -18,7 +18,7 @@ Moreover, DIMet offers a **pathway-based omics integration** between Transcripto
 
 This **Wiki** provides instructions and examples for configuring and running DIMet in command line. It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
-To use our new **DIMet Galaxy**, please visit  [[2. Using DIMet Galaxy | 2. Using DIMet Galaxy]]
+To use our new **DIMet Galaxy**, please visit  [[4 Using DIMet Galaxy | 4 Using DIMet Galaxy]]
 
 This documentation is divided into the following sections (click on each section name to expand the content):
 
