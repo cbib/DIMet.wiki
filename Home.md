@@ -22,21 +22,24 @@ To use our new **DIMet Galaxy**, please visit  [[2. Using DIMet Galaxy | 2. Usin
 
 This documentation is divided into the following sections (click on each section name to expand the content):
 
-[[1. Using DIMet in the command line | 1. Using DIMet in the command line]]
+- [[1. Using DIMet in the command line | 1. Using DIMet in the command line]]
 
-[[1.1. Documentation organization | 1.1. Documentation organization]]
+  - [[1.1. Using DIMet | 1. Using DIMet in the command line#11-using-dimet]]
 
-[[1.2. Organising your data for the analysis | 1.2. Organising your data for the analysis]]
+    - [[1.1.2. Using DIMet with provided datasets | 1. Using DIMet in the command line#111-using-dimet-with-provided-datasets]]
+    - [[1.1.2. Available analyses | 1. Using DIMet in the command line#112-available-analyses]]
 
-[[1.2.1. Data files | 1.2.1. Data files]] 
+  - [[1.2. Organising your data for the analysis | 1.2. Organising your data for the analysis]]
 
-[[1.2.2. Configuration files | 1.2.2. Configuration files]]
+    - [[1.2.1. Data files | 1.2.1. Data files]] 
 
-[[2. Using DIMet Galaxy | 2. Using DIMet Galaxy]]
+    - [[1.2.2. Configuration files | 1.2.2. Configuration files]]
 
-[[3. Statistical tests | 3. Statistical tests]]
+- [[2. Using DIMet Galaxy | 2. Using DIMet Galaxy]]
 
-[[4. Output | 4. Output]]
+- [[3. Statistical tests | 3. Statistical tests]]
+
+- [[4. Output | 4. Output]]
 
 [[Getting help | Getting help]]
 
