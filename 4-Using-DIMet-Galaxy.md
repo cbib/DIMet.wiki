@@ -29,18 +29,18 @@ Each module has its own documentation in the DIMet Galaxy interface.
 
 ### The input data for our DIMet Galaxy version
 
-The input data for our DIMet Galaxy version follows the rules as explained in [[1.2.1. Data files | 1.2.1. Data files]]. Only the tab delimited files with the specified format (metadata and quantifications) must be used in DIMet Galaxy, as no folders are required. 
+The input data for our DIMet Galaxy version follows the rules as explained in [[1.2.1 Data files | 1.2.1 Data files]]. Only the tab delimited files with the specified format (metadata and quantifications) must be used in DIMet Galaxy, as no folders are required. 
 
 
 ### The statistical tests
 
-For comparing groups with DIMet the statistical tests are available at: [[3. Statistical tests | 3. Statistical tests ]]. 
+For comparing groups with DIMet the statistical tests are available at: [[2 Statistical tests | 2 Statistical tests ]]. 
 
 Further explanations and recommendations regarding the statistical tests are available in our Supplementary Material.
 
 ### The output
 
-The output follows the same format whether in Galaxy or in command line. See the section [[4. Output | 4. Output ]]
+The output follows the same format whether in Galaxy or in command line. See the section [[3 Output | 3 Output ]]
 
 
 -----
