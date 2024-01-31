@@ -5,7 +5,7 @@ DIMet runs in the command line environment.
 ## 1.1.1 Using DIMet with provided datasets
 
 To **test the use of DIMet**, we provide datasets, configuration and bash scripts corresponding to the results presented in the manuscript "DIMet: An open-source tool for Differential analysis of Isotope-labeled targeted Metabolomics data" by J. Galvis *et al*. 
-are available at [Zenodo (manuscript_data)](https://zenodo.org/records/10005411):
+are available at [Zenodo (manuscript_data)](https://zenodo.org/records/10579862):
 
  - Download and uncompress the file `datasets_manuscript_DIMet.zip`.    
     
@@ -46,23 +46,19 @@ are available at [Zenodo (manuscript_data)](https://zenodo.org/records/10005411)
     │   └── general_config_timecourse_analysis_Cycloserine.yaml
     ├── data
     │   ├── Cycloserine_data
-    │   │   └── raw
-    │   │       ├── CorrectedIsotopologues.csv
-    │   │       ├── FracContribution_C.csv
-    │   │       ├── metadata_cycloser.csv
-    │   │       └── rawAbundances.csv
+    │   │   ├── CorrectedIsotopologues.csv
+    │   │   ├── FracContribution_C.csv
+    │   │   ├── metadata_cycloser.csv
+    │   │   └── rawAbundances.csv
     │   └── LDHAB-Control_data
-    │       ├── integration_files
-    │       │   ├── DEG_Control_LDHAB.csv
-    │       │   ├── pathways_kegg_metabolites.csv
-    │       │   ├── pathways_kegg_transcripts.csv
-    │       │   └── readme.txt
-    │       └── raw
-    │           ├── AbundanceCorrected.csv
-    │           ├── IsotopologuesAbs.csv
-    │           ├── IsotopologuesProp.csv
-    │           ├── MeanEnrichment13C.csv
-    │           └── metadata_endo_ldh.csv
+    │       ├── DEG_Control_LDHAB.csv
+    │       ├── pathways_kegg_metabolites.csv
+    │       ├── pathways_kegg_transcripts.csv
+    │       ├── AbundanceCorrected.csv
+    │       ├── IsotopologuesAbs.csv
+    │       ├── IsotopologuesProp.csv
+    │       ├── MeanEnrichment13C.csv
+    │       └── metadata_endo_ldh.csv
     ├── run_Cycloserine_timeseries.sh
     └── run_LDHAB-Control.sh
     ```
@@ -79,7 +75,7 @@ are available at [Zenodo (manuscript_data)](https://zenodo.org/records/10005411)
   ./run_Cycloserine_timeseries.sh
   ```
 
-For more examples please download [Zenodo (minimal_examples_DIMet_command_line)](https://zenodo.org/records/8380706)
+For more examples please download [Zenodo (minimal_examples_DIMet_command_line)](https://zenodo.org/records/10579891)
 
 ## 1.1.2 Available analyses
 
