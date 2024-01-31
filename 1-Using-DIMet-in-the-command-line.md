@@ -95,6 +95,9 @@ All these analyses can be executed using a **generic command**, their specifics 
 ```commandline
 python -m dimet -cd config -cn GENERAL_CONFIGURATION_FILENAME
 ```
-The command must be run from the parent directory of the `config` folder (see the clickable bullet 'Whole structure of the downloaded folder' [above](https://github.com/cbib/DIMet/wiki/1.-Using-DIMet-in-the-command-line/#111-using-dimet-with-provided-datasets)). The `-cd` parameter must be set invariably as `config` (the directory containing the config files). The `-cn` parameter indicates the general configuration file name.
+
+The `-cd` parameter must be set invariably as `config` (the directory containing the config files). The `-cn` parameter indicates the general configuration file name.  
+
+The command must be run from the parent directory of the `config` folder (see the clickable bullet 'Whole structure of the downloaded folder' in [[1.1.1 Using DIMet with provided datasets | 1 Using DIMet in the command line#111-using-dimet-with-provided-datasets]]).
 
 The following sections of this Wiki page will guide you to compose your own analysis with the data and the configuration files required for running DIMet in the command line. We encourage the user to download the examples that we provide (Zenodo links in subsection 1.1.1), as they illustrate all the types of analyses. Go to [[1.2 Organising your data for the analysis | 1.2 Organising your data for the analysis]] to start.
