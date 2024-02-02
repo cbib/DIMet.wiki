@@ -29,7 +29,7 @@ Each module has its own documentation in the DIMet Galaxy interface.
 
 ### The input data for our DIMet Galaxy version
 
-The input data for our DIMet Galaxy version follows the rules as explained in [[1.2.1 Data files | 1.2.1 Data files]]. Only the tab delimited files with the specified format (metadata and quantifications) must be used in DIMet Galaxy, as no folders are required. 
+The input data for our DIMet Galaxy version is explained in each module. 
 
 
 ### The statistical tests
