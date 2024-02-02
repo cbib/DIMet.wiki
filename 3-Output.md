@@ -11,7 +11,7 @@ DIMet computes the user defined analysis and generates tabular delimited files t
 | pvalue                   | computed by the chosen statistical test                                     |
 | padj                     | adjusted p-values obtained by the chosen multiple correction method.        |
 | distance_over_span       | the normalized distance between the intervals of the two groups (see below) |
-| FC                       | fold changes* between geometric means                                       |
+| FC                       | fold changes between geometric means                                       |
 | count_nan_samples_group1 | number of values missing in group 1 of samples.                             |
 | count_nan_samples_group2 | number of values missing in group 2 of samples.                             |
 | distance                 | numerator in the distance_over_span ratio                                   |
