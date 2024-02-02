@@ -1,6 +1,6 @@
-When the user performs a data processing involving statistical methods (e.g. a differential analysis) DIMet generates tables that are explained in this section, both for the univariate and the bi-variate analyses.
+When the user performs a data processing involving statistical methods (e.g. a differential analysis) DIMet generates tabular files that are explained in this section, both for the univariate and the bi-variate analyses.
 
-## Output table of the DIMet univariate analyses
+## Output file of the DIMet univariate analyses
 
 DIMet computes the user defined analysis and generates tabular delimited files that have standardized columns:
 
@@ -24,7 +24,8 @@ DIMet computes the user defined analysis and generates tabular delimited files t
 _Note_: the multi-group comparison only generates the _statistic_, _pvalue_ and _padj_ columns. 
 
 
-## Output table of the DIMet bi-variate analyses
+
+## Output file of the DIMet bi-variate analyses
 
 The output table of the bi-variate analysis, performed with via Pearson’s correlation test, contains the following columns:
 
@@ -38,25 +39,40 @@ The output table of the bi-variate analysis, performed with via Pearson’s corr
 
 The correlation\_coefficient is a float between -1 and 1. Please read [here](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html) for more information.
 
+--------------------
+
+<details>     
+  <summary>The output file <b>name</b>  <sub><sup>(click to show/hide)</sup></sub>
+  </summary>
+ The name of each file of the <b>univariate</b> analysis is the string formed by:
+
+
+- Input file name 
+- Compartment abbreviation
+- Groups that were compared (does not apply in the multi-group analysis as all groups are considered)
+- Abbreviation of the statistical test that was applied.
+
+Example: `Abundances--cell–drug-0h-vehicle-0h-ranksum.tsv` indicates a pair-wise differential analysis that compared group ‘*drug 0h’* against ‘*vehicle 0h’* group.
+
+
+The name of each file of the <b>bi-variate</b> analysis includes:
+- Input file name 
+- Compartment abbreviation
+- `MDV` if the entire MDV profiles were compared
+- The groups compared:
+    - the two time-points, followed by the condition, or
+    - the two conditions, followed by the time point 
+- the statistical test that was applied.
+
+Example: `CorrectedIsotopologues_5--med--MDV-T2h-T0--Control-pearson.tsv` indicates that the MDV profiles were compared between time-points T2h and T0, of the Control condition, using the Pearson's test.
+
+ </details>
+
 
 --------------------
 
 
-<details>     
-   <summary>Output file name specifics<sub><sup>(click to show/hide)</sup></sub>
-   </summary>
- The name of each file is the string formed by the following strings:
-
-- Input file name 
-- Compartment abbreviation
-- Groups that were compared if a differential pairwise analysis was performed.
-- Time points that were compared when time course analysis was performed. 
-- DIMet’s abbreviation of the statistical test that was applied.
-
-Example of a file name of the results of a pair-wise differential analysis comparing ‘*drug 0h’* against ‘*vehicle 0h’* groups `Abundances--cell–drug-0h-vehicle-0h-ranksum.csv`
-
-</details>
-
 *Note*
 
-> In all the output files of the bivariate and univariate analyses, the significance is informed by the **adjusted p-value** (_padj_)|
+> In all the output files of the bivariate and univariate analyses, the significance is informed by the **adjusted p-value** (_padj_)
+
