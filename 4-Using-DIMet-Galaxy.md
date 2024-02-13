@@ -3,8 +3,10 @@
 Visit us in https://usegalaxy.eu/
 
 DIMet Galaxy is composed of several modules, each one has its own user guide.
-You can find each module easily by typing its name in the "Tools" field on the site's left panel (see the end of this page).
-Here we give to the user a general description about these modules.
+You can find each module easily by typing 'dimet' in the search bar:
+
+
+<img src=https://github.com/cbib/DIMet/assets/64928561/211a1a06-dd64-4463-b4bb-e45484c0c1c2 width=400></img>
 
 
 Modules for data processing:
@@ -27,10 +29,5 @@ Module for integration of (tracer) metabolomics and transcriptomics
 
 Each module has its own documentation in the DIMet Galaxy interface. 
 
-
-
------
-
-<img src=https://github.com/cbib/DIMet/assets/64928561/211a1a06-dd64-4463-b4bb-e45484c0c1c2 width=400></img>
 
 
