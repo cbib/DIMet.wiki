@@ -21,8 +21,9 @@ DIMet computes the user defined analysis and generates tabular delimited files t
 | gmean_2                  | geometric mean of the values from samples in group 2                        |
 
 
-_Note_: the multi-group comparison only generates the _statistic_, _pvalue_ and _padj_ columns. 
-
+_Special cases_:
+* The multi-group comparison only generates the _statistic_, _pvalue_ and _padj_ columns.
+* If the user selects the _Fitting of a distribution to the z-scores_ (abbreviation `disfit`) to test for the differential expression (whether in the pair-wise or time-course mode), the multiple correction method is senseless, so it is not applied. In this case the output does not report _padj_, and the significance is directly reported with the _pvalue_ column.
 
 
 ## Output file of the DIMet bi-variate analyses
