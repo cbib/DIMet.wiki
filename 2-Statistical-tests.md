@@ -19,4 +19,4 @@
 | MDV profile comparison between 2 consecutive time-points                                                    | Pearson or Spearman test  | The MDV values of the two consecutive time-points are not correlated                                                     | Correlation of the MDV geometric means of two consecutive time-points                                    |
 | Metabolite total abundances and fractional contribution time-course profile comparison between 2 conditions | Pearson or Spearman test | The time-course values of metabolite total abundance or fractional contribution of the two conditions are not correlated | Correlation of the geometric means (computed across the time-course set of values) of the two conditions |
 
-_Note_: the Spearman test (`spearman`) is the option set by default in DIMet
+_Note_: the Spearman test (`spearman`) is the option set by default in the DIMet's bi-variate analysis.
