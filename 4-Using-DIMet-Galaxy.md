@@ -17,6 +17,8 @@ Modules for data processing:
 
 - `dimet_timecourse_analysis` runs differential analysis for time-course experiments in pairwise fashion for consecutive time points [Link](https://usegalaxy.eu/root?tool_id=dimet_timecourse_analysis)
 
+- `dimet_bivariate_analysis` runs the correlation test to compare MDV profiles, or the metabolite time course profiles  [Link](https://usegalaxy.eu/root?tool_id=dimet_bivariate_analysis)
+
 Modules for visualization:
 
 - `dimet_pca_plot` generates classical PCA plots [Link](https://usegalaxy.eu/root?tool_id=dimet_pca_plot)
