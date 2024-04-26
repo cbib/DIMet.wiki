@@ -1,6 +1,10 @@
-## DIMet is now available in Galaxy Europe!
+## DIMet is available in Galaxy !
 
-Visit us in https://usegalaxy.eu/
+DIMet is available in Galaxy Europe, visit us in https://usegalaxy.eu/
+
+_New_: DIMet is now also available in Workflow4Metabolomics (W4M) at https://workflow4metabolomics.usegalaxy.fr/. 
+All the instructions are the same for both Europe and W4M instances of Galaxy.
+ 
 
 DIMet Galaxy is composed of several modules, each one has its own user guide.
 You can find each module easily by typing 'dimet' in the search bar:
