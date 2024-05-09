@@ -7,10 +7,11 @@ DIMet: Differential analysis of Isotope-labeled targeted Metabolomics data
 
 DIMet is a bioinformatics pipeline for **differential and time-course analysis of targeted isotope-labeled metabolomics data**.
 
-DIMet supports the differential analysis of targeted tracer metabolomics data, which is offered in three modes:
+DIMet supports the differential analysis of targeted tracer metabolomics data, which is offered in four modes:
 * pairwise differential analysis, 
-* time-course, or 
-* multigroup analysis
+* time-course, 
+* multigroup analysis, or
+* entire labeling profiles comparison
 
 To do so, DIMet accepts three types of measures: a) isotopologues’ quantifications, b) fractional contributions (also known as mean enrichment), c) full metabolites’ abundances.
 
@@ -19,6 +20,11 @@ Moreover, DIMet offers a **pathway-based omics integration** between Transcripto
 This **Wiki** provides instructions and examples for configuring and running DIMet in command line. It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
 To use our new **DIMet Galaxy**, please visit  [[4 Using DIMet Galaxy | 4 Using DIMet Galaxy]]
+
+> [!IMPORTANT]
+> When using DIMet, please cite:
+> 
+> Galvis J, Guyon J, Dartigues B, Hecht H, Grüning B, Specque F,  Soueidan H, Karkar S,  Daubon T, Nikolski M. DIMet: An open-source tool for Differential analysis of targeted Isotope-labeled Metabolomics data. _Bioinformatics_ 2024; btae282. [https://doi.org/10.1093/bioinformatics/btae282](https://doi.org/10.1093/bioinformatics/btae282)
 
 This documentation is divided into the following sections (click on each section name to expand the content):
 
