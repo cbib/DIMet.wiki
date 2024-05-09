@@ -11,7 +11,7 @@ DIMet supports the differential analysis of targeted tracer metabolomics data, w
 * pairwise differential analysis, 
 * time-course, 
 * multigroup analysis, or
-* entire labeling profiles comparison
+* entire labeling profiles comparison (bi-variate analysis)
 
 To do so, DIMet accepts three types of measures: a) isotopologues’ quantifications, b) fractional contributions (also known as mean enrichment), c) full metabolites’ abundances.
 
