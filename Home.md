@@ -20,13 +20,15 @@ DIMet supports the differential analysis of targeted tracer metabolomics data, w
 * multigroup analysis, or
 * entire labeling profiles comparison (bi-variate analysis)
 
-To do so, DIMet accepts three types of measures: a) isotopologues’ quantifications, b) fractional contributions (also known as mean enrichment), c) full metabolites’ abundances.
+To do so, DIMet accepts three types of measures: a) isotopologues’ quantifications, b) fractional contributions (also known as mean enrichment), c) full metabolites’ abundances. 
 
 Moreover, DIMet offers a **pathway-based omics integration** between Transcriptomics and Isotope-labeled targeted Metabolomics, using  **Metabolograms**.
 
 This **Wiki** provides instructions and examples for configuring and running DIMet in command line. It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
 To use our new **DIMet Galaxy**, please visit  [[4 Using DIMet Galaxy | 4 Using DIMet Galaxy]]
+
+_Note_: Regarding the **input formats** and normalizations, visit our complementary tool TraceGroomer (https://github.com/cbib/TraceGroomer/wiki). TraceGroomer is also available in Galaxy.
 
 > [!IMPORTANT]
 > When using DIMet, please cite:
