@@ -9,8 +9,10 @@ DIMet: Differential analysis of Isotope-labeled targeted Metabolomics data
 DIMet is a bioinformatics pipeline for **differential and time-course analysis of targeted isotope-labeled metabolomics data**.
 
 
-<img src="blob/6fa418f7a7f212942c9116e1e337068b1b258c01/img/suppl_fig_1-light300.png" alt="functionalities"/>
-<sup>DIMet functionalities. From Galvis J., et al. 2024</sup>
+
+<img src="https://github.com/cbib/DIMet/blob/6fa418f7a7f212942c9116e1e337068b1b258c01/img/suppl_fig_1-light300.png" alt="functionalities" width="950"/>
+
+<sup>DIMet functionalities (Galvis J., <i>et al. Bioinformatics</i>, 2024). DIMet's automatic metabologram (right) can be projected onto a network using external tools such as Inkscape.</sup>
 
 DIMet supports the differential analysis of targeted tracer metabolomics data, which is offered in four modes:
 * pairwise differential analysis, 
