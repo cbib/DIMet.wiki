@@ -19,6 +19,7 @@ Moreover, DIMet offers a **pathway-based omics integration** between Transcripto
 
 
 <img src="img/suppl_fig_1-page.png" alt="drawing" width="160"/>
+
 > DIMet functionalities. From Galvis J., et al. 2024
 
 
