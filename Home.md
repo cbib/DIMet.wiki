@@ -18,7 +18,7 @@ To do so, DIMet accepts three types of measures: a) isotopologues’ quantificat
 Moreover, DIMet offers a **pathway-based omics integration** between Transcriptomics and Isotope-labeled targeted Metabolomics, using  **Metabolograms**.
 
 
-<img src="img/suppl_fig_1-page.png" alt="drawing" width="160"/>
+<img src="img/suppl_fig_1-page.png" alt="functionalities" width="160"/>
 
 > DIMet functionalities. From Galvis J., et al. 2024
 
