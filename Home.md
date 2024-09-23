@@ -17,6 +17,11 @@ To do so, DIMet accepts three types of measures: a) isotopologues’ quantificat
 
 Moreover, DIMet offers a **pathway-based omics integration** between Transcriptomics and Isotope-labeled targeted Metabolomics, using  **Metabolograms**.
 
+
+<img src="img/suppl_fig_1-page.png" alt="drawing" width="160"/>
+> DIMet functionalities. From Galvis J., et al. 2024
+
+
 This **Wiki** provides instructions and examples for configuring and running DIMet in command line. It assumes that you have already installed DIMet as it is explained in the [README](https://github.com/cbib/DIMet). 
 
 To use our new **DIMet Galaxy**, please visit  [[4 Using DIMet Galaxy | 4 Using DIMet Galaxy]]
