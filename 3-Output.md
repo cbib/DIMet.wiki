@@ -25,6 +25,9 @@ _Special cases_:
 * The multi-group comparison only generates the _statistic_, _pvalue_ and _padj_ columns.
 * If the user selects the _Fitting of a distribution to the z-scores_ (abbreviation `disfit`) to test for the differential expression (whether in the pair-wise or time-course mode), the multiple correction method is senseless, so it is not applied. In this case the output does not report _padj_, and the significance is directly reported with the _pvalue_ column.
 
+_Note_:
+The `distance/span` (or $\frac{d}{s}$) is the measure of the distance between two intervals of values (corresponding to the compared groups), normalized by the global span of all the values. This metric takes values between -1 to 1.  Negative $\frac{d}{s}$ values indicate an overlap, which means that this variable (metabolite) can not be a biomarker to distinguish between groups. Positive $\frac{d}{s}$ values show the distance between intervals, the closer to $1$, the greater. Groups that do not overlap reflect a reproducible difference and an indication that this variable is a potential biomarker. This must be interpreted alongside the adjusted $p$-values and the Fold Changes. The $\frac{d}{s}$ is sensitive to outliers, if these are present, careful interpretation is required.
+
 
 ## Output file of the DIMet bi-variate analyses
 
