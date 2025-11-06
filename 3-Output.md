@@ -29,6 +29,11 @@ _Note_:
 The `distance/span` (or $\frac{d}{s}$) is the measure of the distance between two intervals of values (corresponding to the compared groups), normalized by the global span of all the values. This metric takes values between -1 to 1.  Negative $\frac{d}{s}$ values indicate an overlap, which means that this variable (metabolite) can not be a biomarker to distinguish between groups. Positive $\frac{d}{s}$ values show the distance between intervals, the closer to $1$, the greater. Groups that do not overlap reflect a reproducible difference and an indication that this variable is a potential biomarker. This must be interpreted alongside the adjusted $p$-values and the Fold Changes. The $\frac{d}{s}$ is sensitive to outliers, if these are present, careful interpretation is required.
 
 
+
+> When the $\frac{d}{s}$ of a metabolite is greater or equal to the threshold (-0.3 by default) the _padj_ (adjusted $p$-values) are not computed by DIMet, to avoid considering such metabolite as a biomarker. In such cases, the raw $p$-value is merely reported as aside information. 
+
+
+
 ## Output file of the DIMet bi-variate analyses
 
 The output table of the bi-variate analysis, performed with via Pearson’s correlation test, contains the following columns:
