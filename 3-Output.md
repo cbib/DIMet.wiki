@@ -30,7 +30,7 @@ The `distance/span` (or $\frac{d}{s}$) is the measure of the distance between tw
 
 
 
-> When the $\frac{d}{s}$ of a metabolite is greater or equal to the threshold (-0.3 by default) the _padj_ (adjusted $p$-values) are not computed by DIMet, to avoid considering such metabolite as a biomarker. In such cases, the raw $p$-value is merely reported as aside information. 
+> When the $\frac{d}{s}$ of a metabolite is greater or equal to the threshold (-0.3 by default) the _padj_ (adjusted $p$-value) is not computed by DIMet, to avoid considering such metabolite as a biomarker. In such cases, the raw $p$-value is merely reported as aside information. 
 
 
 
